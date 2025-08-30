@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignSpeak - Text/Voice to Sign Language Gesture</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Splash Screen -->
+    <div id="splashScreen" class="splash-screen">
+        <h1>SignSpeak</h1>
+        <p>Connecting with sign language...</p>
+    </div>
+
+    <!-- Main Content -->
+    <div id="mainContent" class="container">
+        <header>
+            <button id="homeButton" onclick="goHome()">🏠 Home</button>
+            <h1>SignSpeak</h1>
+        </header>
+
+        <input type="text" id="textInput" placeholder="Type a word..." oninput="updateTextInput()">
+
+        <div class="buttons">
+            <button onclick="convertTextToSignLanguage()">Convert Text to Gesture</button>
+            <button onclick="startVoiceRecognition()" id="startVoiceBtn">Start Voice Recognition</button>
+        </div>
+
+        <p id="transcript">Your text input will appear here.</p>
+
+        <div id="output">
+            <img id="avatar" src="" alt="Sign Language Gesture" />
+        </div>
+
+        <button onclick="toggleDarkMode()">Toggle Dark Mode</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
